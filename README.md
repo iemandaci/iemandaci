@@ -8,7 +8,7 @@ I turn ideas into working systems with AI. I plan the work, split it across AI a
 
 **How I work**
 
-- **Model-independent knowledge.** Rules, decisions and notes live in plain Markdown (`AGENTS.md`, a second brain), so any model or person can pick up the work.
+- **Model-independent knowledge.** Rules, decisions and notes live in plain Markdown ([`AGENTS.md`](https://agents.md/), a second brain), so any model or person can pick up the work.
 - **Orchestration over prompting.** Large tasks are split into parallel pieces that don't touch each other's files; one lead session merges and verifies.
 - **Shipped, not demoed.** Typecheck, tests, builds and trying it in the real app before anything is called done.
 
